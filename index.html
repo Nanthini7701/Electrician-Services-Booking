@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electric Dreams Header</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <header class="main-header">
+    <!-- Top Section -->
+    <div class="top-bar">
+      <div class="brand-logo">
+        <img src="images/ed.png" alt="Electric Dreams">
+      </div>
+      <div class="contact-actions">
+        <button class="call-btn">Call (+91)1234567890</button>
+        <button class="book-btn">Book Now</button>
+      </div>
+    </div>
+
+    <!-- Navigation Section -->
+    <div class="nav-bar">
+      <div class="search-area">
+        <input type="text" class="search-box" placeholder="🔍 Search electricians">
+      </div>
+      <i class="fas fa-bars hamburger" id="menuToggle"></i>
+      <nav class="menu-links" id="menuLinks">
+        <a href="index.html">Home</a>
+        <a href="Service.html">Services <i class="fas fa-caret-down"></i></a>
+        <a href="Emergency.html">Emergency electrician</a>
+        <a href="About.html">About</a>
+        <a href="Contact.html">Contact</a>
+        <a href="Areas.html">Areas we services</a>
+        <a href="Account.html">Account</a>
+        <a href="#cartSidebar">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <!---====HERO====-->
+ <section class="hero" aria-label="Hero with blob background">
+  <div class="hero-inner">
+
+    <!-- Blue blob SVG (you can edit path to tweak the shape) -->
+    <svg class="blob" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <g fill="none" fill-rule="evenodd">
+        <path d="M883 128c32 40 30 86 10 129-20 43-58 84-102 115-44 30-94 50-141 75-47 25-90 56-138 66-48 11-101 0-142-21-41-21-71-55-108-79-36-24-80-38-111-70C66 277 48 230 64 186c16-44 55-85 96-110 41-25 90-31 135-36 45-5 88-9 132-25 44-16 90-46 132-36 41 10 73 51 105 89 32 38 65 74 97 114z" fill="#2f7bd8"/>
+      </g>
+    </svg>
+
+    <!-- main image (replace src with your path if needed) -->
+    <figure class="hero-image" role="img" aria-label="Electrical team">
+      <img src="images/5men-removebg-preview.png" alt="Team of workers in safety vests and helmets">
+    </figure>
+
+    <!-- dark band with text -->
+    <div class="info-band" role="region" aria-label="Hero information">
+      <h1>Your Trusted Experts for All Things Electrical</h1>
+      <p>
+        From residential upgrades to large-scale commercial projects, we deliver expert service, quality workmanship,
+        and reliable results.
+      </p>
+    </div>
+
+   
+  </div>
+</section>
+
+
+  <!-- Services Section -->
+  <section class="services-section">
+    <h3>Our Services</h3>
+    <div class="services-wrapper" id="scrolling-cards">
+      <div class="service-card">
+        <img src="images/hall.jpg" alt="Service">
+        <h4>Performance & Efficiency</h4>
+        <p>Smart lighting, efficient technology.</p>
+      </div>
+      <div class="service-card">
+        <img src="images/yellowcap.jpg" alt="Service">
+        <h4>Safe & Reliable Power Distribution</h4>
+        <p>Upgrade your switchboard for improved safety, efficiency, and capacity.</p>
+      </div>
+      <div class="service-card">
+        <img src="images/drill.jpg" alt="Service">
+        <h4>Protect Your Home</h4>
+        <p>Ensure your home is safe with properly installed smoke alarms.</p>
+      </div>
+      <div class="service-card">
+        <img src="images/acrepair.jpg" alt="Service">
+        <h4>Air Conditioning</h4>
+        <p>Stay cool & comfortable, professional servicing for efficient cooling.</p>
+      </div>
+       <div class="service-card">
+        <img src="images/yellowcap1.jpg" alt="Service">
+        <h4>Performance & Efficiency</h4>
+        <p>Smart lighting, efficient technology.</p>
+      </div>
+      <div class="service-card">
+        <img src="images/yellowdress.jpg" alt="Service">
+        <h4>Safe & Reliable Power Distribution</h4>
+        <p>Upgrade your switchboard for improved safety, efficiency, and capacity.</p>
+      </div>
+    </div>
+    <a href="Service.html" class="btn-services">View Services</a>
+  </section>
+
+
+  <main class="page-main-content">
+
+        <section class="why-choose-us-section">
+            <h2 class="section-heading">Why choose us?</h2>
+            
+            <div class="why-choose-us-content-grid">
+                
+                <div class="why-choose-us-visuals">
+                    <img src="images/collage.jpg" alt="Electricians working" class="main-collage-image">
+                    </div>
+
+                <div class="why-choose-us-details">
+                    <p class="intro-text">
+                        Our team is fully licensed and accredited, bringing extensive experience and recognised qualifications in electrical, solar, air conditioning, and more.
+                    </p>
+                    
+                    <div class="stats-grid">
+                        
+                        <div class="stat-card stat-years">
+                            <span class="stat-value">50+</span>
+                            <h4 class="stat-title">Years of Industry Experience</h4>
+                            <p class="stat-description">Combining decades of expertise to provide reliable, effective electrical solutions.</p>
+                        </div>
+                        
+                        <div class="stat-card stat-projects">
+                            <span class="stat-value">5000+</span>
+                            <h4 class="stat-title">Projects Completed</h4>
+                            <p class="stat-description">Reflecting the trust businesses and home owners place in us for ongoing electrical services.</p>
+                        </div>
+                        
+                        <div class="stat-card stat-fix-rate">
+                            <span class="stat-value">98%</span>
+                            <h4 class="stat-title">First-Time Fix Rate</h4>
+                            <p class="stat-description">Proving our efficiency in diagnosing and resolving electrical issues on the first visit.</p>
+                        </div>
+                        
+                        <div class="stat-card stat-savings">
+                            <span class="stat-value">$ 10M</span>
+                            <h4 class="stat-title">Client Energy Savings</h4>
+                            <p class="stat-description">Estimating the financial impact our solutions have had in reducing energy costs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="three-step-process-section">
+            <h2 class="section-heading">Our Proven Three Step Process</h2>
+            
+            <div class="process-steps-grid">
+                
+                <div class="process-step-card step-one">
+                    <span class="step-number">1</span>
+                    <h3 class="step-title">Consultation & Assessment</h3>
+                    <p class="step-description">We begin by understanding your specific needs and goals. Our experts conduct a thorough assessment to recommend the best electrical solutions tailored to your requirements.</p>
+                </div>
+                
+                <div class="process-step-card step-two">
+                    <span class="step-number">2</span>
+                    <h3 class="step-title">Detailed Quote</h3>
+                    <p class="step-description">After assessing your needs, we provide a clear, detailed proposal outlining the recommended approach, estimated timelines, and costs, so you know exactly what to expect.</p>
+                </div>
+                
+                <div class="process-step-card step-three">
+                    <span class="step-number">3</span>
+                    <h3 class="step-title">Installation & Support</h3>
+                    <p class="step-description">Our certified team completes your project with precision and efficiency, keeping you informed every step of the way. After installation, we provide guidance and ongoing support.</p>
+                </div>
+                
+            </div>
+        </section>
+
+    </main>
+
+    <section class="page-footer-elements-wrapper">
+    
+    <section class="testimonial-section-dark">
+        <h2 class="section-title-light">What Our Happy Customers Are Saying</h2>
+        <p class="section-subtitle-light">Discover why our clients trust us to keep their homes and businesses spotless.</p>
+
+        <div class="testimonials-grid-footer">
+            
+            <div class="testimonial-card-footer">
+                <div class="rating-stars-footer">★★★★★</div>
+                <p class="testimonial-text-footer">Had my private power pole replaced, they did an exceptional job. Competitive pricing, was well below the other quotes I got for the job. Great service!</p>
+                <div class="customer-info-footer">
+                    <img src="images/profile.png" alt="Stephen Watts" class="customer-avatar-footer">
+                    <div class="customer-details-footer">
+                        <p class="customer-name-footer">Stephen Watts</p>
+                        <p class="customer-title-footer">Private Power Pole Installation</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card-footer">
+                <div class="rating-stars-footer">★★★★★</div>
+                <p class="testimonial-text-footer">Connor was very diligent in troubleshooting our outdoor low voltage lighting. No problem now, all resolved by Connor, he's a good troubleshooter.</p>
+                <div class="customer-info-footer">
+                    <img src="images/profile1.png" alt="Dean Mckenzie" class="customer-avatar-footer">
+                    <div class="customer-details-footer">
+                        <p class="customer-name-footer">Dean Mckenzie</p>
+                        <p class="customer-title-footer">Outdoor Lighting</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card-footer">
+                <div class="rating-stars-footer">★★★★★</div>
+                <p class="testimonial-text-footer">Connor and the team done an exceptional job at our property on a number of electrical tasks including the installation of downlights and ceiling fans.</p>
+                <div class="customer-info-footer">
+                    <img src="images/profile2.png" alt="Daniel Pollifrone" class="customer-avatar-footer">
+                    <div class="customer-details-footer">
+                        <p class="customer-name-footer">Daniel Pollifrone</p>
+                        <p class="customer-title-footer">Lighting & Ceiling Fans</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card-footer">
+                <div class="rating-stars-footer">★★★★★</div>
+                <p class="testimonial-text-footer">Had my power short out, called after hours. they came out within one hour and had my power back up in no time! Reasonable pricing and knowledgeable tradesman. Great job mate.</p>
+                <div class="customer-info-footer">
+                    <img src="images/profile4.png" alt="Dean Orchard" class="customer-avatar-footer">
+                    <div class="customer-details-footer">
+                        <p class="customer-name-footer">Dean Orchard</p>
+                        <p class="customer-title-footer">Emergency Call-Out</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="trusted-brands-section">
+        <h2 class="section-title-dark">Trusted Brands We Work With</h2>
+        <div class="brands-logo-container">
+            <img src="images/schneider electric.png" alt="Schneider Electric Logo" class="brand-logo-img">
+            <img src="images/hager.png" alt="Hager Logo" class="brand-logo-img">
+            <img src="images/clipsal.png" alt="Clipsal Logo" class="brand-logo-img">
+            <img src="images/nhb.png" alt="NHB Logo" class="brand-logo-img">
+        </div>
+    </section>
+    
+    <section class="footer-cta-banner">
+        <div class="cta-content-wrapper">
+            <h3 class="cta-heading">Get in Touch with Electric Dreams Electrical Today</h3>
+            <a href="tel:+911234567890" class="cta-phone-btn">Call (+91)1234567890</a>
+        </div>
+    </section>
+
+    <section class="faq-section-footer">
+        <h2 class="section-title-dark">Frequently Asked Questions</h2>
+        <p class="section-subtitle-dark">Everything you need to know about our services.</p>
+        
+        <div class="faq-list-container">
+            <div class="faq-item-footer">
+                <h4 class="faq-question-footer">Did you charge call-out fee?</h4>
+                <p class="faq-answer-footer">No! We offer a $0 callout fee During Business Hours, so you only pay for the work we do—no hidden costs or surprises.</p>
+            </div>
+            <div class="faq-item-footer">
+                <h4 class="faq-question-footer">Do you offer emergency electrical services?</h4>
+                <p class="faq-answer-footer">Yes! We provide 24/7 emergency electrical repairs, ensuring you get fast and reliable service when you need it most.</p>
+            </div>
+            <div class="faq-item-footer">
+                <h4 class="faq-question-footer">Do you work with business and commercial properties?</h4>
+                <p class="faq-answer-footer">Yes! We provide comprehensive commercial electrical services, including office fit-outs, lighting upgrades, and compliance testing.</p>
+            </div>
+            <div class="faq-item-footer">
+                <h4 class="faq-question-footer">Are you licensed and insured?</h4>
+                <p class="faq-answer-footer">Yes! Voltaic Electrical is fully licensed and insured, ensuring all work meets Australian safety standards.</p>
+            </div>
+        </div>
+    </section>
+
+</section>
+
+
+
+  
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2 class="cart-title">Cart</h2>
+            <button class="cart-close-btn" id="cartCloseBtn">✕</button>
+        </div>
+        <div class="cart-item-display">
+            <p class="cart-item-name">Bulb/tubelight holder installation</p>
+            <div class="cart-quantity-control">
+                <span class="cart-add-label">Add</span>
+                <div class="quantity-selector">
+                    <button class="quantity-btn minus-btn" data-service-id="1">−</button>
+                    <span class="item-quantity" data-service-id="1">1</span>
+                    <button class="quantity-btn plus-btn" data-service-id="1">+</button>
+                </div>
+            </div>
+            <p class="cart-amount">Amount: ₹<span class="current-total-amount">109</span></p>
+        </div>
+        
+        <div class="cart-visit-fee-banner">
+            <p>Add ₹<span class="amount-to-save">92</span> more to save on visitation fees</p>
+        </div>
+
+        <button class="book-now-btn" onclick="window.location.href='Payment.html'">Book now</button>
+
+        <div class="cart-offer-card">
+            <div class="offer-icon-text">
+                <span class="offer-icon">🏷️</span>
+                <div class="offer-details">
+                    <p class="offer-title">Get visitation fees offer</p>
+                    <p class="offer-subtitle">On orders above ₹200</p>
+                </div>
+            </div>
+            <a href="#" class="view-more-offers-link">View more offers</a>
+        </div>
+
+        <div class="cart-promise-card">
+            <h4 class="promise-title">UC promise</h4>
+            <ul class="promise-list">
+                <li><span class="promise-check">✓</span> Verified professionals</li>
+                <li><span class="promise-check">✓</span> Hassle free booking</li>
+                <li><span class="promise-check">✓</span> Transparent pricing</li>
+            </ul>
+        </div>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+  <!--======FOOTER====-->
+  
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-grid">
+      
+      <!-- Brand -->
+      <div class="footer-brand" onclick="window.location.href='index.html'">
+        <img src="images/ed.png" alt="Electric Dreams">
+        <p>Voltaic Electrical provides expert residential, commercial, and emergency electrical services across Perth.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-google"></i></a>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div class="footer-services">
+        <h3 class="footer-title">Services</h3>
+        <div class="footer-links">
+          <a href="#">Lighting</a>
+          <a href="#">Private Power Poles</a>
+          <a href="#">Smoke Alarms</a>
+          <a href="#">EV Chargers</a>
+          <a href="#">Air Conditioning</a>
+          <a href="#">Thermographic Imaging</a>
+          <a href="#">View All</a>
+        </div>
+      </div>
+
+      <!-- Company -->
+      <div class="footer-company">
+        <h3 class="footer-title">Company</h3>
+        <div class="footer-links">
+          <a href="#">About</a>
+          <a href="#">Service Areas</a>
+          <a href="#">Contact</a>
+          <a href="#">Reviews</a>
+          <a href="#">Resources</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-contact">
+        <h3 class="footer-title">Get in Touch</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Location, Chennai</p>
+        <p><i class="fas fa-phone"></i> (+91)1234567890</p>
+        <p><i class="fas fa-envelope"></i> Support@electricdreams.com</p>
+      </div>
+
+    </div>
+  </footer>
+  <script src="JS/script.js">    </script>
+<script src="JS/scroll.js"></script>
+<script src="JS/cart.js"></script>
+</body>
+</html>

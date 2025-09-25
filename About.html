@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electric Dreams Header</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="CSS/about.css">
+</head>
+<body>
+
+  <header class="main-header">
+    <!-- Top Section -->
+    <div class="top-bar">
+      <div class="brand-logo">
+        <img src="images/ed.png" alt="Electric Dreams">
+      </div>
+      <div class="contact-actions">
+        <button class="call-btn">Call (+91)1234567890</button>
+        <button class="book-btn">Book Now</button>
+      </div>
+    </div>
+
+    <!-- Navigation Section -->
+    <div class="nav-bar">
+      <div class="search-area">
+        <input type="text" class="search-box" placeholder="🔍 Search electricians">
+      </div>
+      <i class="fas fa-bars hamburger" id="menuToggle"></i>
+      <nav class="menu-links" id="menuLinks">
+        <a href="index.html">Home</a>
+        <a href="Service.html">Services <i class="fas fa-caret-down"></i></a>
+        <a href="Emergency.html">Emergency electrician</a>
+        <a href="About.html">About</a>
+        <a href="Contact.html">Contact</a>
+        <a href="Areas.html">Areas we services</a>
+        <a href="Account.html">Account</a>
+        <a href="#cartSidebar">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+
+   <section class="about-section">
+    <!-- Heading -->
+    <h2 class="about-heading">About Electric Dreams</h2>
+    <p class="about-subtext">We are here to provide tailored solutions that meet your unique electrical needs.</p>
+
+    <!-- Row 1 -->
+    <div class="about-row">
+      <div class="about-col">
+        <img src="images/5men.jpg" alt="Workers">
+      </div>
+      <div class="about-col">
+        <h3 class="about-title">Who we are ?</h3>
+        <p class="about-text">
+          Electric dreams Group was founded with a passion for powering the community responsibly. We are a team of licensed Master Electricians and certified specialists in solar, air conditioning, and thermal imaging, dedicated to delivering the highest standard of service.
+          <br><br>
+          <b>Electrical Contractors License:</b> 12356 <br>
+          <b>Solar Accreditation Australia:</b> Sg7638297 <br>
+          <b>Refrigeration License:</b> L109876 <br>
+          <b>Communication License:</b> T37634 <br>
+          <b>Cat1 Vibration Analysis</b><br>
+          <b>Cat 1 Infrared Thermal Imaging</b><br>
+          <b>Member of Master Electricians</b>
+        </p>
+      </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="about-row">
+      <div class="about-col">
+        <h3 class="about-title">Our Services</h3>
+        <p class="about-text">
+          Our comprehensive range of services is designed to address a wide variety of energy needs across residential, commercial, and industrial sectors. From electrical installations and solar systems to EV charging stations, thermal imaging, and industrial lighting, our goal is to offer solutions that not only meet immediate requirements but also support long-term sustainability.
+          <br><br>
+          We work with leading brands like Clipsal, Tesla, and Solar Edge to ensure our clients receive the best products on the market. Whether you're looking to save on energy costs, reduce environmental impact, or enhance your property's value, we have the expertise and tools to make it happen.
+        </p>
+      </div>
+      <div class="about-col">
+        <img src="images/girlandboy.jpg" alt="Services">
+      </div>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="about-row">
+      <div class="about-col">
+        <img src="images/2men.jpg" alt="Commitment">
+      </div>
+      <div class="about-col">
+        <h3 class="about-title">Our Commitment to You</h3>
+        <p class="about-text">
+          At electric dreams Solutions Group, client satisfaction isn’t just a goal; it’s the foundation of our business. We’re committed to transparent communication, exceptional customer service, and craftsmanship that lasts. From the initial consultation to project completion, we keep our clients informed every step of the way, ensuring their questions are answered, timelines are clear, and expectations are met.
+          <br><br>
+          Our reputation is built on trust and quality, and we take pride in every project we undertake. We’re here to make your transition to efficient, sustainable energy as smooth and rewarding as possible.
+        </p>
+      </div>
+    </div>
+
+    <!-- Contact Box -->
+    <div class="about-contact-box">
+      <div class="about-contact-text">
+        Get in Touch with Electric Dreams <br> Electrical Today
+      </div>
+      <a href="tel:+911234567890">
+        <button class="about-contact-btn">Call(+91)1234567890</button>
+      </a>
+    </div>
+  </section>
+
+
+
+
+
+  
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2 class="cart-title">Cart</h2>
+            <button class="cart-close-btn" id="cartCloseBtn">✕</button>
+        </div>
+        <div class="cart-item-display">
+            <p class="cart-item-name">Bulb/tubelight holder installation</p>
+            <div class="cart-quantity-control">
+                <span class="cart-add-label">Add</span>
+                <div class="quantity-selector">
+                    <button class="quantity-btn minus-btn" data-service-id="1">−</button>
+                    <span class="item-quantity" data-service-id="1">1</span>
+                    <button class="quantity-btn plus-btn" data-service-id="1">+</button>
+                </div>
+            </div>
+            <p class="cart-amount">Amount: ₹<span class="current-total-amount">109</span></p>
+        </div>
+        
+        <div class="cart-visit-fee-banner">
+            <p>Add ₹<span class="amount-to-save">92</span> more to save on visitation fees</p>
+        </div>
+
+        <button class="book-now-btn" onclick="window.location.href='Payment.html'">Book now</button>
+
+        <div class="cart-offer-card">
+            <div class="offer-icon-text">
+                <span class="offer-icon">🏷️</span>
+                <div class="offer-details">
+                    <p class="offer-title">Get visitation fees offer</p>
+                    <p class="offer-subtitle">On orders above ₹200</p>
+                </div>
+            </div>
+            <a href="#" class="view-more-offers-link">View more offers</a>
+        </div>
+
+        <div class="cart-promise-card">
+            <h4 class="promise-title">UC promise</h4>
+            <ul class="promise-list">
+                <li><span class="promise-check">✓</span> Verified professionals</li>
+                <li><span class="promise-check">✓</span> Hassle free booking</li>
+                <li><span class="promise-check">✓</span> Transparent pricing</li>
+            </ul>
+        </div>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+  <!--======FOOTER====-->
+  
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-grid">
+      
+      <!-- Brand -->
+      <div class="footer-brand">
+        <img src="images/ed.png" alt="Electric Dreams">
+        <p>Voltaic Electrical provides expert residential, commercial, and emergency electrical services across Perth.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-google"></i></a>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div class="footer-services">
+        <h3 class="footer-title">Services</h3>
+        <div class="footer-links">
+          <a href="#">Lighting</a>
+          <a href="#">Private Power Poles</a>
+          <a href="#">Smoke Alarms</a>
+          <a href="#">EV Chargers</a>
+          <a href="#">Air Conditioning</a>
+          <a href="#">Thermographic Imaging</a>
+          <a href="#">View All</a>
+        </div>
+      </div>
+
+      <!-- Company -->
+      <div class="footer-company">
+        <h3 class="footer-title">Company</h3>
+        <div class="footer-links">
+          <a href="#">About</a>
+          <a href="#">Service Areas</a>
+          <a href="#">Contact</a>
+          <a href="#">Reviews</a>
+          <a href="#">Resources</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-contact">
+        <h3 class="footer-title">Get in Touch</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Location, Chennai</p>
+        <p><i class="fas fa-phone"></i> (+91)1234567890</p>
+        <p><i class="fas fa-envelope"></i> Support@electricdreams.com</p>
+      </div>
+
+    </div>
+  </footer>
+  <script src="JS/script.js">    </script>
+<script src="JS/scroll.js"></script>
+<script src="JS/cart.js"></script>
+</body>
+</html>

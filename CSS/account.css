@@ -1,0 +1,876 @@
+ /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    /* Header wrapper */
+    .main-header {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+    }
+
+    /* Top bar with logo and call/book buttons */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    .brand-logo img {
+      height: 50px;
+      width: 70px;
+    }
+
+    .contact-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .call-btn {
+      background: #f15a22;
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 20px;
+      border: none;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .book-btn {
+      border: 1px solid #f15a22;
+      background: #fff;
+      color: #f15a22;
+      padding: 8px 16px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    /* Nav bar */
+    .nav-bar {
+      background: #f15a22;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 20px;
+      flex-wrap: wrap;
+      position: relative;
+    }
+
+    .search-area {
+      flex: 1;
+      max-width: 350px;
+      margin-right: 20px;
+    }
+
+    .search-box {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 20px;
+      border: 1px solid #ccc;
+    }
+
+    .menu-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .menu-links a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      font-size: 24px;
+      color: #fff;
+      cursor: pointer;
+    }
+/* Cart Sidebar */
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -350px; /* Hidden by default */
+    width: 320px; /* Adjusted width */
+    height: 100%;
+    background-color: #fff;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.2);
+    transition: right 0.3s ease-in-out;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box; /* Include padding in width */
+    border-left: 1px solid #eee;
+}
+
+.cart-sidebar.open {
+    right: 0; /* Slide in */
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.cart-title {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #0d1a2f;
+    margin: 0;
+}
+
+.cart-close-btn {
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    cursor: pointer;
+    color: #666;
+}
+.cart-close-btn:hover {
+    color: #333;
+}
+
+.cart-item-display {
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.cart-item-name {
+    font-weight: bold;
+    color: #0d1a2f;
+    margin-bottom: 10px;
+}
+
+.cart-quantity-control {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.cart-add-label {
+    font-size: 0.9em;
+    color: #555;
+    margin-right: 15px;
+}
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.quantity-btn {
+    background-color: #f0f0f0;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    color: #555;
+    border-radius: 5px;
+    width: 30px; /* Fixed width for buttons */
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.quantity-btn:hover {
+    background-color: #e0e0e0;
+}
+.quantity-selector .minus-btn {
+    border-right: 1px solid #ddd;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.quantity-selector .plus-btn {
+    border-left: 1px solid #ddd;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+.item-quantity {
+    padding: 5px 10px;
+    min-width: 25px; /* Ensure space for numbers */
+    text-align: center;
+    color: #333;
+    font-weight: bold;
+}
+
+.cart-amount {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #0d1a2f;
+    text-align: right;
+}
+
+.cart-visit-fee-banner {
+    background-color: #fde6e1; /* Light orange-red */
+    color: #e2613d;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 0.9em;
+    margin-bottom: 20px;
+}
+
+.book-now-btn {
+    background-color: #e2613d;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 20px;
+    font-size: 1.1em;
+    font-weight: bold;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-bottom: 20px;
+}
+.book-now-btn:hover {
+    background-color: #c74d2f;
+}
+
+.cart-offer-card {
+    border: 1px dashed #e2613d;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.offer-icon-text {
+    display: flex;
+    align-items: center;
+}
+.offer-icon {
+    font-size: 1.8em;
+    margin-right: 10px;
+}
+.offer-title {
+    font-weight: bold;
+    color: #0d1a2f;
+    margin-bottom: 3px;
+}
+.offer-subtitle {
+    font-size: 0.85em;
+    color: #666;
+    margin: 0;
+}
+.view-more-offers-link {
+    color: #e2613d;
+    font-weight: bold;
+    font-size: 0.9em;
+    white-space: nowrap;
+}
+
+.cart-promise-card {
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 15px;
+}
+.promise-title {
+    font-weight: bold;
+    color: #0d1a2f;
+    margin-bottom: 10px;
+}
+.promise-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.95em;
+    color: #555;
+}
+.promise-list li {
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+}
+.promise-check {
+    color: #28a745; /* Green checkmark */
+    font-weight: bold;
+    margin-right: 8px;
+    font-size: 1.1em;
+}
+
+/* Overlay for when cart is open */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+.overlay.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.account-page-wrapper {
+
+    width: 900px;
+    margin: 80px auto 50px auto;
+    padding: 0 20px;
+}
+.page-header-title {
+    text-align: center;
+
+    font-size: 1.8em;
+    color: #0d1a2f;
+    margin-bottom: 50px;
+}
+
+/* ========================================================================= */
+/* Login Card Styles */
+/* ========================================================================= */
+.login-card {
+    background-color: #fff;
+    border-radius: 10px;
+   border: 1px solid rgb(69, 68, 68);
+    box-shadow: 0 10px 15px rgba(16, 15, 15, 0.1);
+    padding: 30px;
+    margin-bottom: 30px;
+}
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.login-icon {
+    font-size: 2em;
+    color: #555;
+}
+.card-title {
+    font-size: 1.2em;
+    color: #333;
+    margin: 0;
+}
+
+/* Phone Login Card 1 Specifics */
+.phone-login-form {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.phone-login-form .form-group {
+    flex-grow: 1;
+}
+.verification-note {
+    font-size: 0.85em;
+    color: #e2613d;
+    margin: 5px 0 0 0;
+}
+
+/* Sign In Card 2 Specifics */
+.signin-card .card-title {
+    margin-bottom: 25px;
+}
+.signin-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.form-row1{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+} 
+.form-row {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.form-label {
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+/* Inputs and Buttons */
+input[type="tel"], input[type="email"], input[type="password"] {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+.cta-button {
+    background-color: #e2613d;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    white-space: nowrap;
+}
+.log-in-btn {
+    align-self: flex-start;
+    margin-top: 20px; /* Aligns with the input row */
+}
+.verify-btn {
+    background-color: #e2613d; /* Orange Verify button */
+    margin-top: 5px;
+}
+.sign-in-btn {
+    background-color: #e2613d; /* Orange Sign in button */
+    margin-top: 5px;
+}
+.submit-group {
+    justify-content: flex-end; /* Pushes the sign-in button to the bottom of the row */
+}
+
+/* ========================================================================= */
+/* Base Card & Typography (Assuming a parent container exists for width) */
+/* ========================================================================= */
+.signin-card {
+    background-color: #fff;
+    border: 1px solid #353434; /* Light border around the whole card */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 900px; /* Example max-width for the card */
+}
+
+.card-title {
+    font-size: 1.3em;
+    text-align: center;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+/* ========================================================================= */
+/* Two-Column Layout with Separator */
+/* ========================================================================= */
+.signin-form-layout {
+    display: grid;
+    /* Define two columns of equal width */
+    grid-template-columns: 1fr 1fr; 
+    gap: 30px;
+    padding: 0 20px; /* Inner padding to push content away from edges */
+    position: relative;
+}
+
+/* Vertical Separator Line */
+.signin-form-layout::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 100%;
+    width: 1px;
+    background-color: #e0e0e0; /* Light gray line */
+}
+
+/* Styling for both columns */
+.column-left, .column-right {
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Left Column Specifics */
+.phone-column {
+    /* Align items to the right to visually balance the center line */
+    align-items: flex-end; 
+    padding-right: 40px; /* Extra padding to separate content from line */
+}
+
+/* Right Column Specifics */
+.email-password-column {
+    padding-left: 40px; /* Extra padding to separate content from line */
+}
+
+/* Form Group Styles */
+.form-group {
+    width: 100%;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-label {
+    font-size: 0.9em;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+input[type="tel"], input[type="email"], input[type="password"] {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box; /* Ensures padding is inside the element's width */
+}
+
+/* Button Styles */
+.cta-button {
+    background-color: #e2613d;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    white-space: nowrap;
+    width: auto; /* Buttons only take necessary width */
+}
+
+.verify-btn {
+    align-self: flex-start; /* Ensures button aligns with the input on the right */
+    width: 100%;
+    max-width: 120px; /* Control the width of the verify button */
+    margin-top: 5px;
+}
+
+.submit-button-wrapper {
+    /* Pushes the button to the bottom of the right column */
+    margin-top: auto; 
+    padding-top: 20px;
+}
+
+.sign-in-btn {
+    width: 100%;
+    max-width: 120px; /* Control the width of the sign-in button */
+    margin-top: 5px;
+}
+
+/* ========================================================================= */
+/* OTP Modal Pop-up (otp.jpg) */
+/* ========================================================================= */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: none; /* Initially hidden */
+    justify-content: center;
+    align-items: center;
+    z-index: 1050;
+}
+
+.otp-modal-content {
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.modal-title {
+    font-size: 1.1em;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.otp-input-area {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.otp-input {
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    font-size: 1.5em;
+    border: none;
+    border-bottom: 2px solid #ccc; /* Underline effect */
+    outline: none;
+}
+.otp-input:focus {
+    border-bottom-color: #e2613d;
+}
+
+.resend-section {
+    font-size: 0.9em;
+    margin-bottom: 30px;
+}
+.resend-link {
+    color: #e2613d;
+    font-weight: bold;
+    text-decoration: none;
+}
+.try-again-timer {
+    color: #e2613d;
+    margin: 5px 0 0 0;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.back-btn {
+    background-color: #ccc; /* Default 'Back' button style */
+    color: #333;
+    flex: 1;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.submit-otp-btn {
+    background-color: #e2613d;
+    color: #fff;
+    flex: 1;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+
+    /*=======FOOTER========*/
+    
+    /* Footer wrapper */
+    .main-footer {
+      background: #f15a22;
+      color: #fff;
+      padding: 40px 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Column styles */
+    .footer-brand img {
+      height: 40px;
+      margin-bottom: 10px;
+    }
+
+    .footer-brand p {
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 12px;
+    }
+
+    .footer-social a {
+      color: #fff;
+      font-size: 18px;
+      text-decoration: none;
+    }
+
+    .footer-title {
+      font-weight: bold;
+      font-size: 16px;
+      margin-bottom: 12px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-links a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-contact p {
+      font-size: 14px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer-contact i {
+      font-size: 14px;
+    }
+    /* Responsive */
+    @media (max-width: 992px) {
+      .contact-actions {
+        flex-direction: column;
+        align-items: flex-end;
+      }
+
+      .search-area {
+        margin: 10px 0;
+      }
+
+      .nav-bar {
+        flex-wrap: nowrap;
+      }
+
+      .hamburger {
+        display: block;
+        margin-left: auto;
+      }
+
+      .menu-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      .menu-links.active {
+        display: flex;
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .contact-actions {
+        width: 100%;
+        flex-direction: row;
+        justify-content: flex-start;
+      }
+       .account-page-wrapper {
+        margin: 40px auto;
+    }
+    .phone-login-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .log-in-btn {
+        width: 100%;
+        margin-top: 10px;
+    }
+    .form-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .submit-group {
+        justify-content: flex-start;
+    }
+    .verify-btn, .sign-in-btn {
+        width: 100%;
+        margin-top: 0;
+    }
+ .hero-team {
+    max-width: 500px;
+  }
+  .hero-textbox {
+    margin: 150px 15px 20px;
+  }
+   .signin-card {
+        padding: 20px 10px;
+        margin: 20px 10px;
+    }
+    
+    .signin-form-layout {
+        /* Stack columns vertically */
+        grid-template-columns: 1fr;
+        padding: 0;
+        gap: 20px;
+    }
+
+    /* Hide the vertical line when stacked */
+    .signin-form-layout::after {
+        content: none;
+    }
+
+    /* Reset padding and alignment for mobile */
+    .column-left, .column-right {
+        padding: 0 15px;
+        align-items: stretch; /* Stretch content full width */
+        border-bottom: 1px solid #e0e0e0; /* Add a horizontal separator */
+        padding-bottom: 20px;
+    }
+
+    /* Remove bottom border on the last column */
+    .column-right {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+
+    .verify-btn, .sign-in-btn {
+        max-width: 100%; /* Make buttons full width on mobile */
+    }
+
+    .submit-button-wrapper {
+        padding-top: 0;
+    }
+      .search-area {
+        width: 100%;
+        max-width: 100%;
+      }
+       .footer-grid {
+        grid-template-columns: 1fr;
+      }
+       .service-card {
+        min-width: 220px;
+      }
+      .hero-message {
+        margin: -30px 10px 20px;
+      }
+       .hero-message-alt {
+      margin: -30px 10px 20px;
+    }
+    }
+      @media (max-width: 480px) {
+      .service-card {
+        min-width: 200px;
+      }
+    }
